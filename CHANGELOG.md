@@ -10,6 +10,7 @@ Format mengikuti Keep a Changelog; versi mengikuti Semantic Versioning.
 - Tujuh tema kegiatan kokurikuler untuk SMA/MA, komponen resmi (tujuan–aktivitas–asesmen),
   alur perancangan, dan alokasi waktu referensi.
 - Template rancangan kegiatan kokurikuler di `references/output-template.md`.
+- Catatan kolom kokurikuler di rapor pada `references/e-rapor.md`.
 - Catatan verifikasi resmi 11 Desember 2026 di `references/kebijakan-terkini.md`.
 
 ### Diubah

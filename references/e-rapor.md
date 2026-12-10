@@ -24,6 +24,22 @@ Langkah teknis yang sering ada di aplikasi:
 
 Sebutkan langkah ini sebagai **umum**; jangan mengklaim urutan persis versi terbaru tanpa verifikasi.
 
+## Kolom kokurikuler di rapor
+
+Menurut *Panduan Kokurikuler* BSKAP 2025, asesmen kegiatan kokurikuler dilaporkan dalam
+**kolom tersendiri** pada rapor hasil belajar. Ketentuannya:
+
+- deskripsi didasarkan pada asesmen formatif dan sumatif projek;
+- tidak harus mengacu pada Capaian Pembelajaran suatu mata pelajaran;
+- tulis capaian dimensi Profil Lulusan yang dikuatkan, bukan angka mentah atau peringkat;
+- nama kolom, menu, dan format mengikuti aplikasi e-Rapor serta kebijakan sekolah.
+
+Contoh deskripsi (fiktif):
+
+> Dalam projek tema Rekayasa dan Teknologi, menunjukkan penalaran kritis saat menganalisis
+> kebutuhan pengguna dan kreativitas dalam membuat purwarupa situs. Kolaborasi dan komunikasi
+> tampak baik saat presentasi; perlu penguatan pada dokumentasi proses.
+
 ## Prinsip deskripsi capaian
 
 1. **Berbasis bukti** — merujuk TP yang dikuasai dan yang belum.

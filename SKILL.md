@@ -144,6 +144,8 @@ Saat membantu deskripsi rapor:
    dan yang perlu ditingkatkan.
 3. Jangan menyebut angka mentah, peringkat, atau membandingkan antarsiswa.
 4. Panjang wajar (1–3 kalimat), bahasa Indonesia baku, tanpa singkatan tidak jelas.
+5. Untuk kegiatan kokurikuler, gunakan kolom tersendiri dan deskripsi capaian dimensi Profil
+   Lulusan — bukan nilai mata pelajaran.
 
 Panduan + contoh: `references/e-rapor.md`.
 
