@@ -7,13 +7,13 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Skill format](https://img.shields.io/badge/Skill-SKILL.md-blue.svg)](#struktur-repo)
 [![Jenjang](https://img.shields.io/badge/Jenjang-SMA-orange.svg)](#peta-materi)
-[![Versi](https://img.shields.io/badge/Versi-1.0.0-purple.svg)](CHANGELOG.md)
+[![Versi](https://img.shields.io/badge/Versi-1.1.0-purple.svg)](CHANGELOG.md)
 
 ---
 
 ## Kenapa skill ini?
 
-Guru Informatika SMA mengajar tiga tingkat sekaligus dengan beban administrasi yang berat: modul ajar, LKPD, kisi-kisi, soal HOTS, rubrik, deskripsi e-Rapor, proyek P5, pembinaan OSN, dan pengelolaan lab. Skill ini membantu menyusun semuanya dengan cepat, konsisten, dan sesuai kerangka Kurikulum Merdeka.
+Guru Informatika SMA mengajar tiga tingkat sekaligus dengan beban administrasi yang berat: modul ajar, LKPD, kisi-kisi, soal HOTS, rubrik, deskripsi e-Rapor, kegiatan kokurikuler (Projek Penguatan Profil Lulusan), pembinaan OSN, dan pengelolaan lab. Skill ini membantu menyusun semuanya dengan cepat, konsisten, dan sesuai kerangka Kurikulum Merdeka.
 
 Yang membedakannya:
 
@@ -49,15 +49,33 @@ Yang membedakannya:
 - Template rekap nilai generik.
 - Panduan alur pengisian (dengan catatan verifikasi versi).
 
-### P5 dan OSN
-- Proyek P5 tema rekayasa & teknologi.
+### Kokurikuler dan OSN
+- Rancangan kegiatan kokurikuler/Projek Penguatan Profil Lulusan: tujuan, aktivitas, asesmen.
+- Pemetaan delapan dimensi Profil Lulusan dan rubrik sesuai fase.
+- Tema SMA yang berlaku, contoh proyek Informatika, dan alokasi waktu referensi.
 - Rutinitas pembinaan OSN/Bebras.
-- Rubrik dan jadwal latihan.
 
 ### Lab dan diferensiasi
 - SOP lab, tata tertib, troubleshooting ringan.
 - Remedial dan pengayaan.
 - Alternatif saat lab/internet terbatas.
+
+---
+
+## Istilah terbaru: P5 menjadi kegiatan kokurikuler
+
+**P5 sudah digantikan.** Nama resmi yang dipakai sekarang adalah **kegiatan kokurikuler** untuk mencapai **delapan dimensi Profil Lulusan**; projeknya disebut **Projek Penguatan Profil Lulusan**. Istilah P5 (Projek Penguatan Profil Pelajar Pancasila) dipertahankan di skill ini hanya sebagai istilah lama agar guru tidak bingung saat membaca dokumen lama.
+
+Delapan dimensi Profil Lulusan: keimanan dan ketakwaan terhadap Tuhan YME, kewargaan, penalaran kritis, kreativitas, kolaborasi, kemandirian, kesehatan, dan komunikasi.
+
+Tema untuk SMA/MA: Gaya Hidup Berkelanjutan, Kearifan Lokal, Bhinneka Tunggal Ika, Bangunlah Jiwa dan Raganya, Suara Demokrasi, Rekayasa dan Teknologi, serta Kewirausahaan. **Kebekerjaan hanya untuk SMK.**
+
+Sumber resmi:
+
+- [Panduan Kokurikuler PAUD, Dikdas, dan Menengah (BSKAP, 2025)](https://repositori.kemendikdasmen.go.id/33287/)
+- [Mengenal Projek Penguatan Profil Lulusan](https://pusatinformasi.rumahpendidikan.kemendikdasmen.go.id/hc/id/articles/52478129813913-Mengenal-Projek-Penguatan-Profil-Lulusan)
+- [Komponen Kegiatan Kokurikuler](https://pusatinformasi.rumahpendidikan.kemendikdasmen.go.id/hc/id/articles/52478141443993-Komponen-Kegiatan-Kokurikuler)
+- [Tema Projek Berdasarkan Jenjang](https://pusatinformasi.rumahpendidikan.kemendikdasmen.go.id/hc/id/articles/52478140758425-Tema-Projek-Berdasarkan-Jenjang)
 
 ---
 
@@ -190,11 +208,13 @@ nilai kuat di analisis data dan lemah di jaringan. Gunakan inisial saja, bahasa 
 1–3 kalimat.
 ```
 
-### P5
+### Kegiatan kokurikuler
 
 ```text
-@skill-agent-guru-informatika-sma Rancang proyek P5 tema rekayasa dan teknologi:
-website profil UMKM sekitar sekolah. 5 pekan, kelas X, tim 4 orang. Sertakan rubrik.
+@skill-agent-guru-informatika-sma Rancang kegiatan kokurikuler (Projek Penguatan Profil
+Lulusan; dahulu P5) tema Rekayasa dan Teknologi: website profil UMKM sekitar sekolah.
+5 pekan, kelas X, tim 4 orang. Petakan dimensi Profil Lulusan, susun tujuan–aktivitas–
+asesmen, dan sertakan rubrik.
 ```
 
 ### Pembaruan skill
@@ -227,7 +247,7 @@ skill-agent-guru-informatika-sma/
 │   ├── asesmen-hots.md             # KKTP, kisi-kisi, soal HOTS, rubrik
 │   ├── e-rapor.md                  # deskripsi capaian, alur e-Rapor, etika data
 │   ├── praktikum-coding.md         # Scratch, Python, SQL, spreadsheet, jaringan
-│   ├── p5-osn.md                   # proyek P5, pembinaan OSN/Bebras
+│   ├── kokurikuler-osn.md          # kegiatan kokurikuler/Projek Penguatan Profil Lulusan, OSN/Bebras
 │   ├── lab-dan-remedial.md         # SOP lab, troubleshooting, remedial, pengayaan
 │   ├── kebijakan-terkini.md        # watchlist kebijakan + sumber resmi
 │   ├── output-template.md          # template siap pakai
@@ -246,12 +266,13 @@ skill-agent-guru-informatika-sma/
 Skill ini membantu menyusun **draf profesional**, bukan dokumen resmi final.
 
 - Nomor regulasi dan versi e-Rapor dapat berubah; selalu cek sumber resmi.
+- Istilah P5 sudah digantikan oleh kegiatan kokurikuler; jangan memakai P5 sebagai nama resmi terbaru.
 - Kebijakan yang belum terverifikasi ditandai `[PERLU VERIFIKASI]`.
 - Guru tetap wajib meninjau, menyesuaikan dengan sekolah, dan memvalidasi ke pengawas/dinas.
 - Soal dan materi yang dihasilkan perlu diperiksa kebenaran teknisnya sebelum dipakai.
 - Jangan gunakan untuk memalsukan dokumen, data siswa, atau nilai.
 
-Sumber resmi utama: [kemdikdasmen.go.id](https://www.kemdikdasmen.go.id), [kurikulum.kemdikbud.go.id](https://kurikulum.kemdikbud.go.id), [erapor.kemdikbud.go.id](https://erapor.kemdikbud.go.id).
+Sumber resmi utama: [kemdikdasmen.go.id](https://www.kemdikdasmen.go.id), [Pusat Informasi Rumah Pendidikan](https://pusatinformasi.rumahpendidikan.kemendikdasmen.go.id), [Repositori Kemendikdasmen](https://repositori.kemendikdasmen.go.id), [kurikulum.kemdikbud.go.id](https://kurikulum.kemdikbud.go.id), [erapor.kemdikbud.go.id](https://erapor.kemdikbud.go.id).
 
 ---
 

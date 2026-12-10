@@ -8,7 +8,7 @@
 Nama penyusun · institusi · tahun · jenjang · kelas · fase
 Alokasi waktu (JP × pertemuan)
 Kompetensi awal siswa
-Dimensi profil pelajar yang disasar
+Dimensi Profil Lulusan yang disasar (bila terintegrasi kokurikuler)
 Sarana dan prasarana
 Target peserta didik (regular/kesulitan belajar/berpencapaian tinggi)
 Model pembelajaran
@@ -81,7 +81,23 @@ Kemendikdasmen (2025) memperkenalkan pendekatan **pembelajaran mendalam**: berke
 - **Bermakna**: materi terhubung dengan kehidupan dan masalah nyata.
 - **Menggembirakan**: aktivitas menantang namun aman untuk mencoba dan salah.
 
-> Detail regulasi dan istilah resmi **perlu verifikasi** ke sumber Kemendikdasmen terbaru.
+> Istilah ini dipakai dalam *Panduan Kokurikuler* BSKAP 2025. Nomor regulasi implementasi
+> kurikulum tetap perlu dicek ke JDIH/sumber resmi.
+
+## Kaitan dengan kegiatan kokurikuler
+
+Kegiatan kokurikuler (Projek Penguatan Profil Lulusan; dahulu disebut P5) bukan pengganti
+modul ajar intrakurikuler. Bedanya:
+
+- **Modul ajar** mengikat CP, TP, dan asesmen mata pelajaran.
+- **Rancangan kokurikuler** memetakan dimensi/elemen/sub-elemen Profil Lulusan, memilih tema
+  SMA, lalu merancang aktivitas dan asesmen projek lintas disiplin.
+
+Jika sekolah meminta modul ajar terintegrasi kokurikuler, tambahkan di bagian informasi umum:
+tema kokurikuler, dimensi Profil Lulusan, dan produk/aksi yang dihasilkan. Jangan memaksakan
+seluruh TP masuk ke projek; pilih yang relevan dan tetap penuhi CP Informatika.
+
+Panduan komponen dan tema: `kokurikuler-osn.md`.
 
 ## Diferensiasi praktis
 

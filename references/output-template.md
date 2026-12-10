@@ -12,7 +12,7 @@
 - Jenjang/Kelas/Fase:
 - Alokasi waktu:
 - Kompetensi awal:
-- Dimensi profil pelajar:
+- Dimensi Profil Lulusan:
 - Sarana dan prasarana:
 - Target peserta didik:
 - Model pembelajaran:
@@ -64,7 +64,52 @@
 ...
 ```
 
-## 2. Kisi-kisi
+## 2. Rancangan Kegiatan Kokurikuler (Projek Penguatan Profil Lulusan)
+
+```markdown
+# RANCANGAN KEGIATAN KOKURIKULER
+
+## A. Identitas
+- Satuan pendidikan:
+- Tahun ajaran:
+- Fase/kelas:
+- Tema (pilih tema SMA yang berlaku):
+- Alokasi waktu:
+- Mata pelajaran/muatan yang diintegrasikan:
+- Mitra (bila ada):
+
+## B. Tujuan
+- Dimensi Profil Lulusan:
+- Elemen/sub-elemen:
+- Rumusan tujuan projek:
+- Rubrik pencapaian (sesuai fase):
+
+## C. Aktivitas
+| Tahap | Aktivitas | Asesmen | Waktu |
+|---|---|---|---|
+| Temukan konteks | ... | ... | ... |
+| Definisikan tantangan | ... | ... | ... |
+| Riset dan ide solusi | ... | ... | ... |
+| Purwarupa | ... | ... | ... |
+| Uji coba dan umpan balik | ... | ... | ... |
+| Perbaikan | ... | ... | ... |
+| Presentasi dan refleksi | ... | ... | ... |
+
+## D. Asesmen
+- Formatif:
+- Sumatif:
+- Instrumen:
+- Bukti belajar:
+
+## E. Produk dan Tindak Lanjut
+- Produk/aksi:
+- Dokumentasi:
+- Refleksi siswa:
+- Refleksi guru:
+- Tindak lanjut:
+```
+
+## 3. Kisi-kisi
 
 ```markdown
 | No | TP | Materi | Indikator | Level | Bentuk | No. Soal |
@@ -72,7 +117,7 @@
 | 1 | | | | C3 | PG | 1 |
 ```
 
-## 3. Kartu soal
+## 4. Kartu soal
 
 ```markdown
 **Nomor:** 1
@@ -92,7 +137,7 @@ E. ...
 **Pembahasan:** ...
 ```
 
-## 4. Rubrik
+## 5. Rubrik
 
 ```markdown
 | Aspek | 4 | 3 | 2 | 1 |
@@ -102,7 +147,7 @@ E. ...
 | Penyajian | ... | ... | ... | ... |
 ```
 
-## 5. Deskripsi e-Rapor
+## 6. Deskripsi e-Rapor
 
 ```markdown
 Nama/Inisial: [contoh]
@@ -112,7 +157,7 @@ Deskripsi:
 Menunjukkan penguasaan ... Perlu peningkatan pada ... Disarankan ...
 ```
 
-## 6. LKPD
+## 7. LKPD
 
 ```markdown
 # LKPD — [Judul]
@@ -139,7 +184,7 @@ Nama: ...    Kelas: ...
 ...
 ```
 
-## 7. Ringkasan untuk pengawas
+## 8. Ringkasan untuk pengawas
 
 ```markdown
 **Ringkasan Pembelajaran**

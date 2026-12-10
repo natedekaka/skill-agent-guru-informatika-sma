@@ -48,6 +48,6 @@ Contoh kalimat guru:
 
 - "Update skill ini dengan aturan e-Rapor tahun ajaran 2026/2027."
 - "Tambahkan bagian etika penggunaan AI generatif untuk siswa SMA."
-- "Revisi bagian P5 sesuai panduan terbaru; tandai yang belum pasti."
+- "Revisi bagian kokurikuler (dahulu P5) sesuai panduan terbaru; tandai yang belum pasti."
 
 Agen wajib merespons dengan: berkas yang diubah, ringkasan perubahan, sumber, dan status verifikasi.

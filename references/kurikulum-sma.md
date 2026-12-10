@@ -9,8 +9,10 @@
 |---|---|---|
 | Permendikbudristek No. 12 Tahun 2024 | Kurikulum pada PAUD, jenjang pendidikan dasar, dan menengah | Stabil |
 | Kepmendikbudristek No. 032/H/KR/2024 | Capaian Pembelajaran (CP) PAUD–SMA/SMK/SLB | Stabil |
+| Panduan Kokurikuler PAUD, Dikdas, dan Menengah (BSKAP, 2025) | Rujukan kegiatan kokurikuler, delapan dimensi Profil Lulusan, tema, komponen, alokasi waktu | Terverifikasi sebagai panduan (bukan regulasi) |
+| Permendikdasmen No. 13 Tahun 2025 | Disebut sumber sekunder sebagai dasar implementasi kurikulum/kokurikuler | `[PERLU VERIFIKASI]` — belum ditemukan di JDIH |
 | Ketentuan e-Rapor Kurikulum Merdeka | Aplikasi dan panduan resmi | Berubah per tahun ajaran |
-| Kebijakan Kemendikdasmen terbaru (2025–2026) | Pendekatan pembelajaran, asesmen, profil lulusan | **Perlu verifikasi** |
+| Kebijakan Kemendikdasmen terbaru (2025–2026) | Pendekatan pembelajaran mendalam, asesmen, Profil Lulusan | Sebagian terverifikasi via panduan; nomor regulasi cek JDIH |
 
 Jika nomor regulasi di atas tidak dapat dipastikan, tulis: "mengacu pada ketentuan Kurikulum Merdeka
 yang berlaku — verifikasi nomor regulasi di laman resmi."
@@ -75,13 +77,29 @@ JP efektif = JP per minggu × jumlah minggu efektif
 | TP | Tujuan Pembelajaran, turunan CP yang terukur |
 | ATP | Alur Tujuan Pembelajaran, urutan TP + alokasi waktu |
 | KKTP | Kriteria Ketercapaian Tujuan Pembelajaran |
-| P5 | Projek Penguatan Profil Pelajar Pancasila |
+| Profil Lulusan | delapan dimensi kompetensi dan karakter yang dituju pendidikan |
+| Kegiatan kokurikuler | penguatan, pendalaman, dan/atau pengayaan intrakurikuler untuk Profil Lulusan |
+| Projek Penguatan Profil Lulusan | projek lintas disiplin dalam kegiatan kokurikuler |
+| P5 | istilah lama (Projek Penguatan Profil Pelajar Pancasila); sudah digantikan |
 | PjBL | Project-Based Learning |
 | PBL | Problem-Based Learning |
 | Diferensiasi | penyesuaian konten, proses, atau produk |
 | Asesmen diagnostik | pemetaan awal kemampuan siswa |
 | Asesmen formatif | umpan balik selama pembelajaran |
 | Asesmen sumatif | penilaian capaian akhir |
+
+## Hubungan intrakurikuler, kokurikuler, dan ekstrakurikuler
+
+| Kegiatan | Fokus | Contoh di Informatika |
+|---|---|---|
+| Intrakurikuler | CP, TP, dan materi mata pelajaran | pembelajaran Algoritma dan Pemrograman |
+| Kokurikuler | projek lintas disiplin untuk delapan dimensi Profil Lulusan | projek dashboard data sampah sekolah |
+| Ekstrakurikuler | minat dan bakat | klub robotika, coding club |
+| Budaya satuan pendidikan | iklim, norma, dan kebiasaan | etika penggunaan perangkat dan data |
+
+Kokurikuler **tidak menggantikan** jam intrakurikuler Informatika. Keduanya saling menguatkan:
+elemen Informatika menjadi bekal teknis, sedangkan kokurikuler memberi konteks nyata dan
+penguatan karakter.
 
 ## Pola ATP yang aman
 
@@ -105,4 +123,5 @@ Contoh kerangka ATP satu semester (Kelas X, AP):
 - Menyusun modul tanpa alokasi waktu yang realistis.
 - Menganggap semua sekolah memiliki lab lengkap dan internet stabil.
 - Menyebut nomor regulasi tanpa verifikasi.
+- Menyebut P5 sebagai istilah resmi terbaru tanpa menjelaskan penggantinya.
 - Mencampur materi kejuruan SMK ke dalam Informatika SMA.
